@@ -1,1 +1,0 @@
-[Git and GitHub LWU](https://github.com/Manipal-OSF/lwu/wiki/Git-and-GitHub)
