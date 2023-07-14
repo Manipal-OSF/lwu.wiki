@@ -18,7 +18,7 @@ You are expected to complete all of the following
 - GitHub
   - [Beginner GitHub tutorial](https://docs.github.com/en/get-started/quickstart/hello-world)
 
-### End assessment
+### End assessment **(IGNORE IF NOT AN OSF MEMBER)**
 
 - Head to [Assessment repository](https://github.com/Manipal-OSF/GitHub-LWU)
 - Create an issue with the title - `GitHub LWU` and random description.
